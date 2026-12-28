@@ -29,6 +29,13 @@ Writes the entry to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`
 stdout. Python standard library only, deterministic output — running it
 twice produces byte-identical results.
 
+## Why it works
+
+Everyone has stared at a download frozen at 99%. The joke flips the
+power dynamic: the router is not broken, it is negotiating — and the
+missing thank-you for the first 99% makes the betrayal feel personal
+rather than technical.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

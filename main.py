@@ -11,7 +11,8 @@ import os
 
 # One line, <=180 chars: the fresh angle is relationship leverage —
 # the router treats the final 1% as its only bargaining chip and
-# demands gratitude for the 99% it already delivered.
+# demands gratitude for the 99% it already delivered. The apology
+# up front makes the pettiness land harder: it is sorry, not sorry.
 ENTRY = (
     "Sorry, I dropped it at 99% — that last 1% was my only leverage "
     "in this relationship, and you still haven't thanked me for the first 99."
